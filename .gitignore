@@ -1,0 +1,10 @@
+*.sqlite3
+*.log
+venv/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+.idea/
+*.logbackups/
+backups/
